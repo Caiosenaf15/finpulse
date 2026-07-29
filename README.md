@@ -10,14 +10,6 @@ Pipeline de ETL em Python que coleta séries econômicas do **Banco Central do B
 
 ---
 
-## 🖼️ Preview
-
-> _Adicione aqui um screenshot ou GIF do dashboard rodando._
->
-> `![dashboard](docs/preview.png)`
-
----
-
 ## 🎯 Sobre o projeto
 
 O FinPulse nasceu como um projeto de portfólio para praticar um pipeline de **ETL (Extract, Transform, Load)** de ponta a ponta: coleta de dados reais de APIs públicas, limpeza e transformação com `pandas`, persistência em banco relacional, agendamento automático e visualização — tudo com testes automatizados e execução containerizada.
